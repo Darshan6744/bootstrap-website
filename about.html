@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="web.css">
+</head>
+
+<body>
+  <div class="w2">
+    <nav class="navbar navbar-expand-lg a1 ">
+      <div class="container-fluid">
+        <img src="i1.png" alt="Bootstrap" width="200" height="30">
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 ">
+            <li class="nav-item  ">
+              <a class="nav-link active" aria-current="page" href="web.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="course.html">Course </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="teachers.html">Teachers</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="Pricing.html">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn" aria-current="page" href="contact.html">Contact</a>
+            </li>
+
+            <li class="nav-item">
+              <button type="button" class="btn btn-outline-warning" data-bs-toggle="modal"
+                data-bs-target="#exampleModal">book now
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered ">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">Customer Login</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <!-- Email input -->
+              <div data-mdb-input-init class="form-outline mb-4">
+                <input type="email" id="form2Example1" class="form-control" />
+                <label class="form-label" for="form2Example1">Email address</label>
+              </div>
+
+              <!-- Password input -->
+              <div data-mdb-input-init class="form-outline mb-4">
+                <input type="password" id="form2Example2" class="form-control" />
+                <label class="form-label" for="form2Example2">Password</label>
+              </div>
+
+              <!-- 2 column grid layout for inline styling -->
+              <div class="row mb-4">
+                <div class="col d-flex justify-content-center">
+                  <!-- Checkbox -->
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="" id="form2Example31" checked />
+                    <label class="form-check-label" for="form2Example31"> Remember me </label>
+                  </div>
+                </div>
+
+                <div class="col">
+                  <!-- Simple link -->
+                  <a href="#!">Forgot password?</a>
+                </div>
+              </div>
+
+              <!-- Submit button -->
+              <button type="button" data-mdb-button-init data-mdb-ripple-init
+                class="btn btn-primary btn-block mb-4">Sign in</button>
+
+              <!-- Register buttons -->
+              <div class="text-center">
+                <p>Not a member? <a href="#!">Register</a></p>
+                <p></p>
+                <button type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+                  <i class="fab fa-facebook-f"></i>
+                </button>
+
+                <button type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+                  <i class="fab fa-google"></i>
+                </button>
+
+                <button type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+                  <i class="fab fa-twitter"></i>
+                </button>
+
+                <button type="button" data-mdb-button-init data-mdb-ripple-init class="btn btn-link btn-floating mx-1">
+                  <i class="fab fa-github"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            <button type="button" class="btn btn-primary">Save changes</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="container-fluid l1 d-flex flex-column align-items-center justify-content-center ">
+      <h1 class="text-white">About Us</h1>
+      <span>Lorem Ipsum dolroin gravida nibh vel velit.</span>
+
+    </div>
+
+    <div class="container  text-center  mt-5">
+      <h1>About</h1>
+      <p>Lorem Ipsum dolroin gravida nibh vel velit auctor aliquet. Aenean sollicitudin, lorem <br> quis bibendum
+        auctor, nisi elit consequat ipsum, nec sagittis sem!</p>
+    </div>
+    <div class="container d-flex flex-column justify-content-center align-items-center ">
+      <div class="row">
+        <div class="col-md-6 mt-5 b1">
+          <span>2018 BEST SmartEDU education school</span>
+          <h2>Welcome to SmartEDU <br> education school</h2>
+          <p>At SmartEDU, we believe that every learner has the potential to succeed with the right guidance and
+            resources.Our mission is to create a dynamic, supportive, and innovative learning environment where students
+            thrive academically, socially, and personally.</p>
+          <button class="btn mb-2 mr-2 btn-outline-warning" type="button">learn more</button>
+        </div>
+
+        <div class="col-md-6">
+          <img src="i6.jpg" width="450px">
+        </div>
+      </div>
+
+      <div class="row mt-3">
+        <div class="col-md-6">
+          <img src="i7.jpg" width="450px">
+        </div>
+
+        <div class="col-md-6  b1">
+          <h2>The standard Lorem Ipsum <br>passage, used since the 1500s</h2>
+          <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex
+            ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat
+            nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum."</p>
+          <button class="btn mb-5 mr-2 btn-outline-warning" type="button">learn more</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid d-flex flex-row justify-content-center align-items-center gap-5 mb-5 ">
+      <div class="card" style="width: 18rem;">
+        <img src="mission.png" class="card-img-top" alt="...">
+        <div class="card-body">
+          <p class="card-text">There are many variations of passages of Lorem Ipsum available, but the majority have
+            suffered alteration in some form, by injected humour, or randomised words which don't look even slightly
+            believable. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam eligendi expedita, provident
+            cupiditate in excepturi.</p>
+        </div>
+      </div>
+
+
+      <div class="card" style="width: 18rem;">
+        <img src="images.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <p class="card-text">There are many variations of passages of Lorem Ipsum available, but the majority have
+            suffered alteration in some form, by injected humour, or randomised words which don't look even slightly
+            believable. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam eligendi expedita, provident
+            cupiditate in excepturi..</p>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="images (1).jpeg " height="120px" class="card-img-top" alt="...">
+        <div class="card-body">
+          <p class="card-text">There are many variations of passages of Lorem Ipsum available, but the majority have
+            suffered alteration in some form, by injected humour, or randomised words which don't look even slightly
+            believable. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam eligendi expedita, provident
+            cupiditate in excepturi.</p>
+        </div>
+      </div>
+    </div>
+    
+<section class="testimonial-section">
+      <div class="overlay"></div>
+      <div class="container position-relative">
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <h2 class="text-center mb-3">Testimonials</h2>
+              <p class="text-center mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+              <img src="testi_01.png" alt="Client" class="testimonial-img">
+              <h5>Venanda Mercy</h5>
+              <div class="testimonial-box">
+                <div class="quote-icon">“ Wonderful Support!</div><br>
+                <p>They have got my project on time with the competition with a sed highly skilled, and experienced &
+                  professional team.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <h2 class="text-center mb-3">Testimonials</h2>
+              <p class="text-center mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+              <img src="testi_02.png" alt="Client" class="testimonial-img">
+              <h5>John Doe</h5>
+              <div class="testimonial-box">
+                <div class="quote-icon">“</div>
+                <h5>Excellent Support!</h5>
+                <p>They helped us through every stage with great communication and professionalism.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <h2 class="text-center mb-3">Testimonials</h2>
+              <p class="text-center mb-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit...</p>
+              <img src="testi_03.png" alt="Client" class="testimonial-img">
+              <h5>Maria Smith</h5>
+              <div class="testimonial-box">
+                <div class="quote-icon">“</div>
+                <h5>Creative Solutions!</h5>
+                <p>They delivered innovative designs that exceeded our expectations.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Carousel Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="container-fluid bg-warning m1  d-flex flex-row justify-content-center align-items-center ">
+      <div class="img d-flex flex-row justify-content-center align-items-center">
+        <img src="m1.png">
+        <img src="m2.png">
+        <img src="m3.png">
+        <img src="m4.png">
+        <img src="m5.png">
+        <img src="m6.png">
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start bg-body-tertiary text-muted">
+      <!-- Section: Social media -->
+
+      <section class="">
+        <div class="container text-center text-md-start mt-5">
+          <!-- Grid row -->
+          <div class="row mt-3">
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+              <!-- Content -->
+              <h6 class="text-uppercase fw-bold mb-4">
+                About US
+              </h6>
+              <p>
+                Integer rutrum ligula eu dignissim laoreet. Pellentesque venenatis nibh sed tellus faucibus bibendum.
+                Sed fermentum est vitae rhoncus molestie. Cum sociis natoque penatibus et magnis dis montes.
+              </p>
+            </div>
+
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">
+                Information Link
+              </h6>
+              <p>
+                <a href="#!" class="text-reset">Home</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Blog</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Pricing</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">About</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">
+                Useful links
+              </h6>
+              <p>
+                <a href="#!" class="text-reset">Pricing</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Settings</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Orders</a>
+              </p>
+              <p>
+                <a href="#!" class="text-reset">Help</a>
+              </p>
+            </div>
+            <!-- Grid column -->
+
+            <!-- Grid column -->
+            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+              <!-- Links -->
+              <h6 class="text-uppercase fw-bold mb-4">Contact Details</h6>
+              <p><i class="fas fa-home me-3"></i>info@yoursite.com</p>
+              <p>
+                <i class="fas fa-envelope me-3"></i>
+                www.yoursite.com
+              </p>
+              <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+              <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+            </div>
+            <!-- Grid column -->
+          </div>
+          <!-- Grid row -->
+        </div>
+      </section>
+      <!-- Section: Links  -->
+      <!-- Copyright -->
+      <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+        All Rights Reserved. © 2018 SmartEDU Design By : DASHUBHA
+      </div>
+
+      <footer class="bg-body-tertiary text-center text-white">
+        <div class="container p-4 pb-0">
+          <section class="mb-4">
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #3b5998;" href="#!"
+              role="button"><i class="fab fa-facebook-f"></i></a>
+
+            <!-- Twitter -->
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #55acee;" href="#!"
+              role="button"><i class="fab fa-twitter"></i></a>
+
+            <!-- Google -->
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #dd4b39;" href="#!"
+              role="button"><i class="fab fa-google"></i></a>
+
+            <!-- Instagram -->
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #ac2bac;" href="#!"
+              role="button"><i class="fab fa-instagram"></i></a>
+
+            <!-- Linkedin -->
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #0082ca;" href="#!"
+              role="button"><i class="fab fa-linkedin-in"></i></a>
+            <!-- Github -->
+            <a data-mdb-ripple-init class="btn text-white btn-floating m-1" style="background-color: #333333;" href="#!"
+              role="button"><i class="fab fa-github"></i></a>
+          </section>
+        </div>
+      </footer>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </div>
+
+</body>
+
+</html>

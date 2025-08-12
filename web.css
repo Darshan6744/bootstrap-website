@@ -1,0 +1,289 @@
+.a1{
+    background-color: #4c5a7d;
+    text-transform: capitalize;
+    color: #1b6dbf;
+    
+}
+.navbar-nav li a:hover {
+  color: #ffc107 !important;
+  text-decoration: underline; /* Optional: underline on hover */
+}
+
+
+
+.nav-link {
+    color: white !important;
+}
+li a:hover{
+  color: yellow;
+}
+
+  .carousel-item {
+    position: relative;
+  }
+
+  .carousel-caption.centered-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+    .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+ .b1{
+    width: 455px;
+ }
+ 
+ .b2{
+    text-transform: capitalize;
+ }
+ .b1 span{
+    color:#eea412;
+ }
+
+.c1{
+   background-color: #eea412;
+   width: 900px;
+   height: 80px;
+  
+}
+.c1 i{
+   background-color: aliceblue;
+      height: 80px;
+      width: 90px;
+      font-size: 40px;  
+        
+}
+
+.c11 p{
+   font-size: 25px;
+}
+.c11 p ,span{
+   color: aliceblue;
+}
+.z1{
+   height: 200px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.pricing-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.pricing-header {
+    border-radius: 15px 15px 0 0;
+    color: white;
+}
+
+.basic-header {
+    background: linear-gradient(45deg, #3494E6, #EC6EAD);
+}
+
+.pro-header {
+    background: linear-gradient(45deg, #614385, #516395);
+}
+
+.enterprise-header {
+    background: linear-gradient(45deg, #1D976C, #93F9B9);
+}
+.text-center2{
+   background-color: #1b6dbf;
+}
+
+.btn-custom {
+    border-radius: 50px;
+    padding: 10px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.feature-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.feature-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.feature-list li:last-child {
+    border-bottom: none;
+}
+
+.z2{
+    text-transform: capitalize;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.btn-change5 {
+    height: 50px;
+    width: 100px;
+    background: lightseagreen;
+    margin: 20px;
+    float: left;
+    border:0px;
+    color:#fff;
+    box-shadow: 0 0 1px #ccc;
+    -webkit-transition-duration: 0.5s;
+    -webkit-transition-timing-function: linear;
+    box-shadow:0px 0 0 #31708f  inset;
+}
+.btn-change5:hover{
+    box-shadow:100px 0 0 #31708f inset;
+}   
+
+.m1{
+    height: 150px;  
+   
+}
+
+/* img:hover{
+    background-color: #c54040;
+   
+    
+} */
+
+
+.di1,.di2,.di3{
+    background-color: black;
+    padding: 10px;
+}
+
+.testimonial-section {
+      background: url('i4.jpg') no-repeat center center/cover;
+      position: relative;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-attachment: fixed;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1;
+    }
+
+    .container.position-relative {
+      z-index: 2;
+    }
+
+    .testimonial-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+      border: 2px solid white;
+    }
+
+    .testimonial-box {
+      background: #000;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      color: #ccc;
+      margin-top: 15px;
+    }
+
+    .carousel-item {
+      text-align: center;
+    }
+
+    .quote-icon {
+      font-size: 2rem;
+      color: orange;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-color: #fff;
+      border-radius: 50%;
+      padding: 20px;
+    }
+
+    .l1{
+    background: url('banner.jpg');
+    position: relative;
+      height: 250px;
+      background-size: cover;
+      background-position: center;
+     }
+
+.gradient-custom {
+/* fallback for old browsers */
+background: #e7d8e7;
+
+
+.card-registration .select-input.form-control[readonly]:not([disabled]) {
+font-size: 1rem;
+line-height: 2.15;
+padding-left: .75em;
+padding-right: .75em;
+}
+.card-registration .select-arrow {
+top: 13px;
+}}
+
+.card-body{
+  transition-duration: 1s;
+}
+.card-body h5:hover{
+  color:orange;
+  
+}
+
+.w1{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+.w2{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+.w3{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+.w4{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+.w5{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+.w6{
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: capitalize;
+}
+
+.img123{
+  filter: blur(5px);
+}
+
+
+
